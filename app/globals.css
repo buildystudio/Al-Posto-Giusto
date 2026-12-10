@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-instrument), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-limestone: #F5EFE6;
+  --color-linen: #FAF7F2;
+  --color-sand: #EAE0D2;
+  --color-hairline: #DDD3C5;
+  --color-obsidian: #141110;
+  --color-espresso: #1F1918;
+  --color-ink: #141110;
+  --color-ink-secondary: #413B36;
+  --color-ink-muted: #5C534B;
+  --color-velvet: #7D1E28;
+  --color-velvet-hover: #63151D;
+  --color-velvet-soft: #E38A92;
+  --color-emerald: #163832;
+  --color-emerald-soft: #26544B;
+  --color-brass: #8B6425;
+  --color-brass-glow: #E4BE74;
+}
+
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  color-scheme: light;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none;
+  scrollbar-gutter: stable;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Native touch & tap responsiveness — scoped strictly to interactive controls */
+button,
+a,
+[role="button"],
+[role="tab"] {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Prevent iOS Safari zoom on small inputs while keeping desktop compact */
+@media (pointer: coarse) {
+  input,
+  textarea,
+  select {
+    font-size: 1rem;
+  }
+}
+
+/* Tactile pointer-down press feedback */
+.press-feedback {
+  transition:
+    transform 130ms var(--ease-out),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.press-feedback:active {
+  transform: scale(0.97);
+}
+
+/* Capability-gated hovers so touch taps never leave sticky hover states */
+@media (hover: hover) and (pointer: fine) {
+  .hover-lift {
+    transition:
+      transform 240ms var(--ease-out),
+      border-color 200ms ease,
+      background-color 200ms ease,
+      box-shadow 240ms var(--ease-out);
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-2px);
+  }
+
+  .hover-zoom-img {
+    transition: transform 650ms var(--ease-out);
+  }
+
+  .group:hover .hover-zoom-img {
+    transform: scale(1.035);
+  }
+}
+
+/* Editorial paper grain overlay — ultra-subtle cotton menu texture */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+/* LCP-safe Hero pure-CSS entrance — never hides LCP elements behind JS hydration */
+@keyframes heroSubtleRise {
+  from {
+    transform: translateY(14px);
+    opacity: 0.01;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes heroRuleExpand {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes slowKenBurns {
+  from {
+    transform: scale(1.04);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-reveal-1 {
+    animation: heroSubtleRise 520ms var(--ease-out) 40ms both;
+  }
+  .hero-reveal-2 {
+    animation: heroSubtleRise 560ms var(--ease-out) 110ms both;
+  }
+  .hero-reveal-3 {
+    animation: heroSubtleRise 580ms var(--ease-out) 180ms both;
+  }
+  .hero-rule-anim {
+    transform-origin: left center;
+    animation: heroRuleExpand 620ms var(--ease-in-out) 90ms both;
+  }
+  .hero-photo-settle {
+    animation: slowKenBurns 1.2s var(--ease-out) both;
+  }
+}
+
+/* Native top-layer & scrollable modal containment */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.modal-scroll-region {
+  overscroll-behavior: contain;
+}
