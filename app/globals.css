@@ -1,159 +1,406 @@
 @import "tailwindcss";
+@import "tw-animate-css";
 
 @theme inline {
-  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
-  --font-sans: var(--font-instrument), system-ui, -apple-system, sans-serif;
-  --font-mono: var(--font-plex-mono), ui-monospace, SFMono-Regular, monospace;
-
-  --color-limestone: #F5EFE6;
-  --color-linen: #FAF7F2;
-  --color-sand: #EAE0D2;
-  --color-hairline: #DDD3C5;
-  --color-obsidian: #141110;
-  --color-espresso: #1F1918;
-  --color-ink: #141110;
-  --color-ink-secondary: #413B36;
-  --color-ink-muted: #5C534B;
-  --color-velvet: #7D1E28;
-  --color-velvet-hover: #63151D;
-  --color-velvet-soft: #E38A92;
-  --color-emerald: #163832;
-  --color-emerald-soft: #26544B;
-  --color-brass: #8B6425;
-  --color-brass-glow: #E4BE74;
-}
-
-:root {
-  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-sand: #FAF6F0;
+  --color-sand-elevated: #FFFDF9;
+  --color-charcoal: #181210;
+  --color-charcoal-soft: #241B18;
+  --color-bordeaux: #8E2924;
+  --color-bordeaux-dark: #6E1E1A;
+  --color-rattan: #D4A154;
+  --color-brass-ink: #87591E;
+  --color-ink-muted: #594D46;
+  --color-ash-muted: #C7BCB4;
+  --color-basil: #2E6F40;
+  --ease-out-expo: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
-  color-scheme: light;
 }
 
 html {
+  background-color: #181210;
+  color: #181210;
   -webkit-tap-highlight-color: transparent;
   -webkit-text-size-adjust: 100%;
   overscroll-behavior: none;
-  scrollbar-gutter: stable;
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: no-preference) {
   html {
-    scroll-behavior: auto;
+    scroll-behavior: smooth;
   }
 }
 
-/* Native touch & tap responsiveness — scoped strictly to interactive controls */
+body {
+  font-family: var(--font-sans);
+  background-color: #FAF6F0;
+  color: #181210;
+  overflow-x: clip;
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Keep lining numerals in editorial serif headings & prices */
+.font-serif {
+  font-variant-numeric: lining-nums proportional-nums;
+}
+
+/* Mobile-native interaction ergonomics */
 button,
 a,
 [role="button"],
 [role="tab"] {
   touch-action: manipulation;
+}
+
+button,
+[role="button"],
+[role="tab"] {
   user-select: none;
   -webkit-user-select: none;
   -webkit-touch-callout: none;
 }
 
-/* Prevent iOS Safari zoom on small inputs while keeping desktop compact */
-@media (pointer: coarse) {
-  input,
-  textarea,
-  select {
-    font-size: 1rem;
+/* Prevent iOS Safari zoom on form focus (>= 16px) */
+input,
+textarea,
+select {
+  font-size: max(1rem, 1em);
+}
+
+/* Accessible visually-hidden utility (opts out on focus for skip links) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Warm Italian travertine surface */
+.paper-grain {
+  background-color: #FAF6F0;
+  background-image: none;
+}
+
+/* Deep espresso cellar illuminated with Barolo wine & Parmigiano sunset gold */
+.loft-glow {
+  background-color: #181210;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 18% 0%, rgba(142, 41, 36, 0.22), transparent 65%),
+    radial-gradient(ellipse 60% 42% at 86% 100%, rgba(212, 161, 84, 0.12), transparent 65%);
+}
+
+/* Subtle 3-band Italian Tricolore hairline rule */
+.tricolore-rule {
+  display: inline-grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 36px;
+  height: 3px;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+/* Off-screen rendering optimization for Core Web Vitals */
+.section-defer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 760px;
+}
+
+/* Pure CSS masked entrance & specular glass rim (LCP-safe, reduced-motion safe) */
+@keyframes hero-fade-up {
+  from {
+    opacity: 0.001;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
   }
 }
 
-/* Tactile pointer-down press feedback */
-.press-feedback {
-  transition:
-    transform 130ms var(--ease-out),
-    background-color 180ms ease,
-    border-color 180ms ease,
-    color 180ms ease;
+@keyframes mask-slide-up {
+  from {
+    opacity: 0.001;
+    transform: translate3d(0, 108%, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0%, 0);
+  }
 }
 
-.press-feedback:active {
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .marquee-track {
+    animation: marquee-scroll 34s linear infinite;
+  }
+  .marquee-shell:hover .marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+.hero-reveal,
+.hero-reveal-delay,
+.hero-reveal-eyebrow,
+.hero-reveal-lead,
+.hero-reveal-support,
+.hero-reveal-cta,
+.hero-reveal-card,
+.mask-reveal-lead {
+  opacity: 1;
+}
+
+.cinema-grain {
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  opacity: 0.04;
+  mix-blend-mode: overlay;
+}
+
+.glass-rim {
+  border-top: 1px solid rgba(250, 246, 240, 0.24);
+  box-shadow:
+    inset 0 1px 0 rgba(250, 246, 240, 0.14),
+    0 24px 60px rgba(14, 10, 8, 0.45);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-reveal {
+    animation: hero-fade-up 520ms var(--ease-out-expo) both;
+  }
+  .hero-reveal-delay {
+    animation: hero-fade-up 560ms var(--ease-out-expo) 90ms both;
+  }
+  .hero-reveal-eyebrow {
+    animation: hero-fade-up 420ms var(--ease-out-expo) 0ms both;
+  }
+  .hero-reveal-lead {
+    animation: hero-fade-up 520ms var(--ease-out-expo) 50ms both;
+  }
+  .mask-reveal-lead {
+    display: inline-block;
+    animation: mask-slide-up 760ms var(--ease-out-expo) 40ms both;
+  }
+  .hero-reveal-support {
+    animation: hero-fade-up 500ms var(--ease-out-expo) 120ms both;
+  }
+  .hero-reveal-cta {
+    animation: hero-fade-up 500ms var(--ease-out-expo) 180ms both;
+  }
+  .hero-reveal-card {
+    animation: hero-fade-up 560ms var(--ease-out-expo) 160ms both;
+  }
+}
+
+/* Progressive-enhancement scroll progress & mobile inline filmstrip focus */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    @keyframes scroll-progress-scale {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    .scroll-progress-bar {
+      transform-origin: 0% 50%;
+      animation: scroll-progress-scale auto linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @keyframes lookbook-slide-focus {
+      0% {
+        opacity: 0.78;
+        transform: scale(0.95);
+      }
+      22%,
+      78% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      100% {
+        opacity: 0.78;
+        transform: scale(0.95);
+      }
+    }
+
+    .lookbook-slide {
+      animation: lookbook-slide-focus auto linear both;
+      animation-timeline: view(inline);
+      animation-range: cover 0% cover 100%;
+    }
+  }
+}
+
+/* Editorial Press Index dark-invert hover sweep (fine-pointer only) */
+.press-index-row {
+  transition: background-color 220ms var(--ease-out-expo), color 180ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .press-index-row:hover {
+    background-color: #181210;
+    color: #FAF6F0;
+  }
+  .press-index-row:hover .press-index-muted {
+    color: #C7BCB4;
+  }
+  .press-index-row:hover .press-index-accent {
+    color: #D4A154;
+  }
+  .press-index-row:hover .press-index-arrow {
+    transform: translate3d(3px, -3px, 0);
+  }
+}
+
+.press-index-arrow {
+  transition: transform 220ms var(--ease-out-expo);
+}
+
+/* Hover lift gated for fine-pointer devices to prevent sticky touch hover */
+.hover-lift {
+  transition: transform 200ms var(--ease-out-expo), border-color 180ms ease, box-shadow 200ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hover-lift:hover {
+    transform: translate3d(0, -3px, 0);
+  }
+  .hover-zoom-img {
+    transition: transform 320ms var(--ease-out-expo);
+  }
+  .group:hover .hover-zoom-img {
+    transform: scale(1.03);
+  }
+}
+
+/* Tactile press feedback across buttons */
+.press-scale {
+  transition: transform 140ms var(--ease-out-expo), background-color 150ms ease, border-color 150ms ease, color 150ms ease, opacity 150ms ease;
+}
+
+.press-scale:active {
   transform: scale(0.97);
 }
 
-/* Capability-gated hovers so touch taps never leave sticky hover states */
-@media (hover: hover) and (pointer: fine) {
-  .hover-lift {
-    transition:
-      transform 240ms var(--ease-out),
-      border-color 200ms ease,
-      background-color 200ms ease,
-      box-shadow 240ms var(--ease-out);
+/* Accessible tablist underline indicator (survives Forced Colors Mode) */
+.menu-tab[aria-selected="true"] {
+  position: relative;
+}
+
+.menu-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0.75rem;
+  inset-block-end: 0.25rem;
+  border-block-end: 2px solid currentColor;
+  opacity: 0.7;
+}
+
+/* Hide scrollbars cleanly on horizontal mobile tab bar while preserving scroll */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Form validation feedback only after interaction */
+.event-field:user-invalid {
+  border-color: #D4A154;
+}
+
+/* Native dark-mode fallback + progressive base-select styling (zero duplicate arrows) */
+.brand-select {
+  color-scheme: dark;
+}
+
+@supports (appearance: base-select) {
+  .brand-select,
+  .brand-select::picker(select) {
+    appearance: base-select;
   }
 
-  .hover-lift:hover {
-    transform: translateY(-2px);
+  .brand-select {
+    align-items: center;
+    justify-content: space-between;
   }
 
-  .hover-zoom-img {
-    transition: transform 650ms var(--ease-out);
+  .brand-select::picker-icon {
+    color: #D4A154;
   }
 
-  .group:hover .hover-zoom-img {
-    transform: scale(1.035);
+  .brand-select::picker(select) {
+    background-color: #241B18;
+    border: 1px solid rgba(212, 161, 84, 0.35);
+    border-radius: 0.25rem;
+    padding: 0.25rem;
+    color: #FAF6F0;
+    margin-block-start: 0.25rem;
+  }
+
+  .brand-select option {
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.125rem;
+    color: #FAF6F0;
+  }
+
+  .brand-select option:hover,
+  .brand-select option:focus-visible,
+  .brand-select option:checked {
+    background-color: #8E2924;
+    color: #FAF6F0;
+  }
+
+  .brand-select option::checkmark {
+    color: #D4A154;
   }
 }
 
-/* Editorial paper grain overlay — ultra-subtle cotton menu texture */
-.paper-grain {
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
-}
-
-/* LCP-safe Hero pure-CSS entrance — never hides LCP elements behind JS hydration */
-@keyframes heroSubtleRise {
-  from {
-    transform: translateY(14px);
-    opacity: 0.01;
+/* Respect Forced Colors / Windows High Contrast Mode */
+@media (forced-colors: active) {
+  .menu-tab[aria-selected="true"] {
+    outline: 2px solid Highlight;
   }
-  to {
-    transform: translateY(0);
+  .menu-tab[aria-selected="true"]::after {
+    border-block-end-color: Highlight;
     opacity: 1;
   }
 }
 
-@keyframes heroRuleExpand {
-  from {
-    transform: scaleX(0);
-  }
-  to {
-    transform: scaleX(1);
-  }
+/* Native <dialog> top-layer scroll containment and entrance transitions */
+html:has(dialog[open]) {
+  overflow: hidden;
 }
 
-@keyframes slowKenBurns {
-  from {
-    transform: scale(1.04);
-  }
-  to {
-    transform: scale(1);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .hero-reveal-1 {
-    animation: heroSubtleRise 520ms var(--ease-out) 40ms both;
-  }
-  .hero-reveal-2 {
-    animation: heroSubtleRise 560ms var(--ease-out) 110ms both;
-  }
-  .hero-reveal-3 {
-    animation: heroSubtleRise 580ms var(--ease-out) 180ms both;
-  }
-  .hero-rule-anim {
-    transform-origin: left center;
-    animation: heroRuleExpand 620ms var(--ease-in-out) 90ms both;
-  }
-  .hero-photo-settle {
-    animation: slowKenBurns 1.2s var(--ease-out) both;
-  }
-}
-
-/* Native top-layer & scrollable modal containment */
 dialog:modal {
   overscroll-behavior: contain;
 }
@@ -163,6 +410,78 @@ dialog::backdrop {
   overscroll-behavior: contain;
 }
 
-.modal-scroll-region {
-  overscroll-behavior: contain;
+dialog.privacy-dialog,
+dialog.lightbox-dialog {
+  opacity: 0;
+  transition-property: opacity, transform, display, overlay;
+  transition-duration: 0.22s;
+  transition-timing-function: var(--ease-out-expo);
+  transition-behavior: allow-discrete;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.privacy-dialog {
+    transform: scale(0.97);
+  }
+  dialog.lightbox-dialog {
+    transform: scale(0.96);
+  }
+}
+
+dialog.privacy-dialog[open],
+dialog.lightbox-dialog[open] {
+  opacity: 1;
+
+  @starting-style {
+    opacity: 0;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    transform: scale(1);
+
+    @starting-style {
+      transform: scale(0.96);
+    }
+  }
+}
+
+dialog.privacy-dialog::backdrop {
+  background-color: rgb(24 18 16 / 0);
+  backdrop-filter: blur(4px);
+  transition-property: background-color, display, overlay;
+  transition-duration: 0.22s;
+  transition-timing-function: ease-out;
+  transition-behavior: allow-discrete;
+}
+
+dialog.privacy-dialog[open]::backdrop {
+  background-color: rgb(24 18 16 / 0.76);
+
+  @starting-style {
+    background-color: rgb(24 18 16 / 0);
+  }
+}
+
+dialog.lightbox-dialog::backdrop {
+  background-color: rgb(18 13 11 / 0);
+  backdrop-filter: blur(8px);
+  transition-property: background-color, display, overlay;
+  transition-duration: 0.22s;
+  transition-timing-function: ease-out;
+  transition-behavior: allow-discrete;
+}
+
+dialog.lightbox-dialog[open]::backdrop {
+  background-color: rgb(18 13 11 / 0.90);
+
+  @starting-style {
+    background-color: rgb(18 13 11 / 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.privacy-dialog,
+  dialog.lightbox-dialog {
+    transition-duration: 0.1s;
+  }
 }

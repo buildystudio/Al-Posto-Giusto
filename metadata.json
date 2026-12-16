@@ -1,1 +1,5 @@
-{"name":"Al Posto Giusto","description":"Next.js 15 restaurant starter template for Al Posto Giusto (Parque das Nações, Lisboa).","requestFramePermissions":[],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}
+{
+  "name": "Al Posto Giusto",
+  "description": "Pizzeria, Pasta alla Forma & Lounge Bar at Marina Parque das Nações, Lisboa.",
+  "requestFramePermissions": []
+}

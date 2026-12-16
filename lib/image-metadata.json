@@ -1,0 +1,552 @@
+{
+  "/images/bruschetta-pomodoro": {
+    "baseName": "bruschetta-pomodoro",
+    "width": 1920,
+    "height": 1081,
+    "aspectRatio": "1920 / 1081",
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoMAAcAA8BgJbACdADdri5RWQAA98qIqPHvZRHEErMY3jp9hrIVbj5zv/4WWoGAjcrqVJ+auyIFiA6ImO9loMWZDvgAAA==",
+    "fallbackSrc": "/images/bruschetta-pomodoro-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/bruschetta-pomodoro-mobile.avif",
+        "webp": "/images/bruschetta-pomodoro-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/bruschetta-pomodoro-tablet.avif",
+        "webp": "/images/bruschetta-pomodoro-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/bruschetta-pomodoro-desktop.avif",
+        "webp": "/images/bruschetta-pomodoro-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/cannoli-cioccolato": {
+    "baseName": "cannoli-cioccolato",
+    "width": 1920,
+    "height": 1081,
+    "aspectRatio": "1920 / 1081",
+    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAcAA8BgJZwAAxQItbnqQADODLnmF3IG/f+8+6HmoPgyxIJjQVHAuSQi3Kete6F+ZLH/oAfFHAAA",
+    "fallbackSrc": "/images/cannoli-cioccolato-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/cannoli-cioccolato-mobile.avif",
+        "webp": "/images/cannoli-cioccolato-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/cannoli-cioccolato-tablet.avif",
+        "webp": "/images/cannoli-cioccolato-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/cannoli-cioccolato-desktop.avif",
+        "webp": "/images/cannoli-cioccolato-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/cannoli-pistacchio": {
+    "baseName": "cannoli-pistacchio",
+    "width": 1920,
+    "height": 1081,
+    "aspectRatio": "1920 / 1081",
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoMAAcAA8BgJbACdAEfMTFXQAD+ifC/ndHhvCXvprNeiUnqGXdexvhVG6ktXDhh1VhfnMtDNCNQjgC0cVu/Rd1YHN3AAA==",
+    "fallbackSrc": "/images/cannoli-pistacchio-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/cannoli-pistacchio-mobile.avif",
+        "webp": "/images/cannoli-pistacchio-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/cannoli-pistacchio-tablet.avif",
+        "webp": "/images/cannoli-pistacchio-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/cannoli-pistacchio-desktop.avif",
+        "webp": "/images/cannoli-pistacchio-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/cheesecake-caramello": {
+    "baseName": "cheesecake-caramello",
+    "width": 1920,
+    "height": 4219,
+    "aspectRatio": "1920 / 4219",
+    "blurDataURL": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADwAwCdASoMABoAPwFqrk8rJiQiMAgBYCAJbACw7CFZ2YOHlxXSCSkIAP7nNawpixAijlE2SH+Jsz0auOkc1ZPGt8rAgIoXtlhBD7PROKi7gBP4klcOHxZi9TQyvPvv4N6K8JLJsdPVadUW3WTZXy9ZdSoJYnikeL3K8GG9Gz1im3e/W90uWYV0effH1xABlWCkeMenJI4Tmwrr4GNhEsAA",
+    "fallbackSrc": "/images/cheesecake-caramello-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/cheesecake-caramello-mobile.avif",
+        "webp": "/images/cheesecake-caramello-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/cheesecake-caramello-tablet.avif",
+        "webp": "/images/cheesecake-caramello-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/cheesecake-caramello-desktop.avif",
+        "webp": "/images/cheesecake-caramello-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/dining-tables": {
+    "baseName": "dining-tables",
+    "width": 1920,
+    "height": 3412,
+    "aspectRatio": "1920 / 3412",
+    "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACwAwCdASoMABUAPwForE6rJiQiMAgBYCAJZgCdABwaEFqS6V+B4AD2m/kjz9LWNa5LmDy0QrxmmKzQxIPo2gjhqoQTjIfna62Wye+VscrTTe5REuqQ/KSAVs1EY24kTd0l2QPBrn+KE4WMEOlbBEdvQc5+bseYAAA=",
+    "fallbackSrc": "/images/dining-tables-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/dining-tables-mobile.avif",
+        "webp": "/images/dining-tables-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/dining-tables-tablet.avif",
+        "webp": "/images/dining-tables-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/dining-tables-desktop.avif",
+        "webp": "/images/dining-tables-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/insalata-gamberi": {
+    "baseName": "insalata-gamberi",
+    "width": 1920,
+    "height": 3413,
+    "aspectRatio": "1920 / 3413",
+    "blurDataURL": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBACdASoMABUAPwFqrE8rJiQiMAgBYCAJbACdMoR3ACk3G1yoWSZNVyqMAAD5C0Esql0uDZmVI3WgDvEyKmEOS34fsk+4DMn/YswjsoJjKX/2FnPbKd3BGnNjvxned2OQOVxWoRKTCK5akDrf9ex/Qrqz89vtgKiMSGe6Ayf8KcdDsEUhvqPNiF3/ob6FeG7AAAAA",
+    "fallbackSrc": "/images/insalata-gamberi-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/insalata-gamberi-mobile.avif",
+        "webp": "/images/insalata-gamberi-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/insalata-gamberi-tablet.avif",
+        "webp": "/images/insalata-gamberi-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/insalata-gamberi-desktop.avif",
+        "webp": "/images/insalata-gamberi-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/interior-bar": {
+    "baseName": "interior-bar",
+    "width": 1600,
+    "height": 1200,
+    "aspectRatio": "1600 / 1200",
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMAAkAA8BgJaACdADdkZ8C+wAA/sA8WKRaYh1wM61SS2uKJPtLwAN6C9Afgx9Ncn2c/+Vm8PHdC8m9iWH6bEAA",
+    "fallbackSrc": "/images/interior-bar-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/interior-bar-mobile.avif",
+        "webp": "/images/interior-bar-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/interior-bar-tablet.avif",
+        "webp": "/images/interior-bar-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/interior-bar-desktop.avif",
+        "webp": "/images/interior-bar-desktop.webp",
+        "width": 1600
+      }
+    }
+  },
+  "/images/lasagna-classica": {
+    "baseName": "lasagna-classica",
+    "width": 1920,
+    "height": 1081,
+    "aspectRatio": "1920 / 1081",
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAgCdASoMAAcAA8BgJbACdLoAAzsZxmTQXAAA/nISQSXsI71qLUWdiASEVXhKBwC+snALWhah8LfHK0+Gz8ho0UFEEb9Q1/6Z0wZ4AAA=",
+    "fallbackSrc": "/images/lasagna-classica-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/lasagna-classica-mobile.avif",
+        "webp": "/images/lasagna-classica-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/lasagna-classica-tablet.avif",
+        "webp": "/images/lasagna-classica-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/lasagna-classica-desktop.avif",
+        "webp": "/images/lasagna-classica-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/logo": {
+    "baseName": "logo",
+    "width": 1024,
+    "height": 1024,
+    "aspectRatio": "1024 / 1024",
+    "blurDataURL": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4WAoAAAAQAAAACwAACwAAQUxQSF0AAAABcBzbdtN8seVTBJQo0WJyrsJDCfnpbmTXEBETEMzjZ98/yS1Y+0IgXq3Vd46LrIO79xwUD9IDlcS48jPz/e+BSmLoOUo70e8cV9a1c3frXmQQr84qa+JtWebUWAAAVlA4IEoAAACwAQCdASoMAAwAA8BgJYwCdADYtEAAAP70/hk9gWVMdAArnAl9GO/ThnUFqT5CmX/2AqLxkcUv0N4GYPuaRqtmGWIBXZ9Q9dgAAA==",
+    "fallbackSrc": "/images/logo-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/logo-mobile.avif",
+        "webp": "/images/logo-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/logo-tablet.avif",
+        "webp": "/images/logo-tablet.webp",
+        "width": 1024
+      },
+      "desktop": {
+        "avif": "/images/logo-desktop.avif",
+        "webp": "/images/logo-desktop.webp",
+        "width": 1024
+      }
+    }
+  },
+  "/images/marina-window-grana": {
+    "baseName": "marina-window-grana",
+    "width": 440,
+    "height": 434,
+    "aspectRatio": "440 / 434",
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA8BgJZACdADdpuMIisa4AP3jHVMK6W10owj/KUKpZiaUsioshRXdAIS8XiaKSqMsjMmONVQArz+RQyV4SwUMDBc5gAA=",
+    "fallbackSrc": "/images/marina-window-grana-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/marina-window-grana-mobile.avif",
+        "webp": "/images/marina-window-grana-mobile.webp",
+        "width": 440
+      },
+      "tablet": {
+        "avif": "/images/marina-window-grana-tablet.avif",
+        "webp": "/images/marina-window-grana-tablet.webp",
+        "width": 440
+      },
+      "desktop": {
+        "avif": "/images/marina-window-grana-desktop.avif",
+        "webp": "/images/marina-window-grana-desktop.webp",
+        "width": 440
+      }
+    }
+  },
+  "/images/mozzarella-caprese": {
+    "baseName": "mozzarella-caprese",
+    "width": 1920,
+    "height": 3413,
+    "aspectRatio": "1920 / 3413",
+    "blurDataURL": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBACdASoMABUAPwFqrE6rJiQiMAgBYCAJbACdMoEUAAUECay10g/+/xoAAPfdLLZ7GAoeew5lMD++GtUzZts1rXD96BsCAbvmlDIHdVYv25zp1LKV+R1eA0lOer4WRVztxMY2mDmCHOrDJRcoWm2/cvOECTtWT4RyMXrAIAJiL6KiP1M9C8wqjofP5NQgAAA=",
+    "fallbackSrc": "/images/mozzarella-caprese-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/mozzarella-caprese-mobile.avif",
+        "webp": "/images/mozzarella-caprese-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/mozzarella-caprese-tablet.avif",
+        "webp": "/images/mozzarella-caprese-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/mozzarella-caprese-desktop.avif",
+        "webp": "/images/mozzarella-caprese-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/pasta-alla-forma": {
+    "baseName": "pasta-alla-forma",
+    "width": 1920,
+    "height": 2560,
+    "aspectRatio": "1920 / 2560",
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMABAAA8BgJYgCdAEHM2VHEOR4AP6HUKNtZumpgzKR3zByRW3r88qgIHajnfL7k5dsOAQ00B2K/LdECn4vUUzuKm51wpeKAgH4RHmhdSAAAA==",
+    "fallbackSrc": "/images/pasta-alla-forma-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/pasta-alla-forma-mobile.avif",
+        "webp": "/images/pasta-alla-forma-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/pasta-alla-forma-tablet.avif",
+        "webp": "/images/pasta-alla-forma-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/pasta-alla-forma-desktop.avif",
+        "webp": "/images/pasta-alla-forma-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/pasta-shrimp-drinks": {
+    "baseName": "pasta-shrimp-drinks",
+    "width": 1920,
+    "height": 1440,
+    "aspectRatio": "1920 / 1440",
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoMAAkAA8BgJQBOgB6BgkfgAAD4M/TVF1invTxdMbeAoi/IJM0yUCvk3Q18IXqAWZgvnmx1C9RXaCnoAA48AicE/QwF+MAA",
+    "fallbackSrc": "/images/pasta-shrimp-drinks-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/pasta-shrimp-drinks-mobile.avif",
+        "webp": "/images/pasta-shrimp-drinks-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/pasta-shrimp-drinks-tablet.avif",
+        "webp": "/images/pasta-shrimp-drinks-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/pasta-shrimp-drinks-desktop.avif",
+        "webp": "/images/pasta-shrimp-drinks-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/pasta-wheel-prep": {
+    "baseName": "pasta-wheel-prep",
+    "width": 480,
+    "height": 848,
+    "aspectRatio": "480 / 848",
+    "blurDataURL": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoMABUAPwForE6rJiQiMAgBYCAJagCdMoADC5GBUweb/13CKwAA/kaGyp6/uuGhQ6QtHUJ7lUo11OWqwjWUj+t1+iB45VKqvEK4By+BY+lgmmpWPf6Zo7cVfiOlGODdDmUKAfL8AXKRPFGGCEyRHRmewXqrfkFjj0OZw+EDUAA=",
+    "fallbackSrc": "/images/pasta-wheel-prep-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/pasta-wheel-prep-mobile.avif",
+        "webp": "/images/pasta-wheel-prep-mobile.webp",
+        "width": 480
+      },
+      "tablet": {
+        "avif": "/images/pasta-wheel-prep-tablet.avif",
+        "webp": "/images/pasta-wheel-prep-tablet.webp",
+        "width": 480
+      },
+      "desktop": {
+        "avif": "/images/pasta-wheel-prep-desktop.avif",
+        "webp": "/images/pasta-wheel-prep-desktop.webp",
+        "width": 480
+      }
+    }
+  },
+  "/images/pizza-cotto-funghi": {
+    "baseName": "pizza-cotto-funghi",
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": "1920 / 1080",
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoMAAcAA8BgJbACdLoAAnSSfgk0AAD91a0fyKlwlnUXvIHs3uF6q19nmjdP/pGk4gH9Kdfnb157T1S+2zB9D8eZ0AA=",
+    "fallbackSrc": "/images/pizza-cotto-funghi-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/pizza-cotto-funghi-mobile.avif",
+        "webp": "/images/pizza-cotto-funghi-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/pizza-cotto-funghi-tablet.avif",
+        "webp": "/images/pizza-cotto-funghi-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/pizza-cotto-funghi-desktop.avif",
+        "webp": "/images/pizza-cotto-funghi-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/pizza-della-casa": {
+    "baseName": "pizza-della-casa",
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": "1920 / 1080",
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoMAAcAA8BgJYgCdAD7/0TZMMwA9mtlMQpCNt80NXyc1e6DBqhgQc2EsV+JMAElb0lsZwEJGBA9KQ/cn7NYpbLCGsHwAA==",
+    "fallbackSrc": "/images/pizza-della-casa-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/pizza-della-casa-mobile.avif",
+        "webp": "/images/pizza-della-casa-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/pizza-della-casa-tablet.avif",
+        "webp": "/images/pizza-della-casa-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/pizza-della-casa-desktop.avif",
+        "webp": "/images/pizza-della-casa-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/pizza-google-table": {
+    "baseName": "pizza-google-table",
+    "width": 1200,
+    "height": 900,
+    "aspectRatio": "1200 / 900",
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABQAgCdASoMAAkAA8BgJQBOj+DE/wOmKoHgSQAA/Zne+o/nri266RV3KYnwYIYkPIQW0mnQUMMzmxEHPZ2HAazYRKIlcflfnqKCMk0USQpTGj9i66Wr0AAA",
+    "fallbackSrc": "/images/pizza-google-table-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/pizza-google-table-mobile.avif",
+        "webp": "/images/pizza-google-table-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/pizza-google-table-tablet.avif",
+        "webp": "/images/pizza-google-table-tablet.webp",
+        "width": 1200
+      },
+      "desktop": {
+        "avif": "/images/pizza-google-table-desktop.avif",
+        "webp": "/images/pizza-google-table-desktop.webp",
+        "width": 1200
+      }
+    }
+  },
+  "/images/pizza-heart-wine": {
+    "baseName": "pizza-heart-wine",
+    "width": 1600,
+    "height": 1344,
+    "aspectRatio": "1600 / 1344",
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoMAAoAA8BgJbACdLoAAyCQPV3megAA/quy1El/8TdejcsZJ73Zsgoryd/mUQUJGcJ0FRHTJFu1h3JcMWTextF5UY4NtGww56x9POVTzfyXja0AAAA=",
+    "fallbackSrc": "/images/pizza-heart-wine-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/pizza-heart-wine-mobile.avif",
+        "webp": "/images/pizza-heart-wine-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/pizza-heart-wine-tablet.avif",
+        "webp": "/images/pizza-heart-wine-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/pizza-heart-wine-desktop.avif",
+        "webp": "/images/pizza-heart-wine-desktop.webp",
+        "width": 1600
+      }
+    }
+  },
+  "/images/pizza-pepperoni": {
+    "baseName": "pizza-pepperoni",
+    "width": 1920,
+    "height": 2560,
+    "aspectRatio": "1920 / 2560",
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwAgCdASoMABAAA8BgJbACdAYv/ZvPuY0/gAD1w4So6mtL0KuGkjoazXkvn5uMFK4v0jQtdi19ULGiT45/k0VnJ+WR2nlfz44tLvOu3qi/mhAJNO/UiwfhwkCiwSyAGSMVgpywq8WoAA==",
+    "fallbackSrc": "/images/pizza-pepperoni-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/pizza-pepperoni-mobile.avif",
+        "webp": "/images/pizza-pepperoni-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/pizza-pepperoni-tablet.avif",
+        "webp": "/images/pizza-pepperoni-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/pizza-pepperoni-desktop.avif",
+        "webp": "/images/pizza-pepperoni-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/pizza-trio-spread": {
+    "baseName": "pizza-trio-spread",
+    "width": 1920,
+    "height": 1081,
+    "aspectRatio": "1920 / 1081",
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoMAAcAA8BgJZgCdADdpcmMuAAA/swduNkif7ROBJL9+670U3oNVgfb4WqoY02UWl8Y0mO4Cfx1AzjQAAA=",
+    "fallbackSrc": "/images/pizza-trio-spread-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/pizza-trio-spread-mobile.avif",
+        "webp": "/images/pizza-trio-spread-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/pizza-trio-spread-tablet.avif",
+        "webp": "/images/pizza-trio-spread-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/pizza-trio-spread-desktop.avif",
+        "webp": "/images/pizza-trio-spread-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/spaghetti-forma": {
+    "baseName": "spaghetti-forma",
+    "width": 1920,
+    "height": 3045,
+    "aspectRatio": "1920 / 3045",
+    "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABwBACdASoMABMAPwFqrE6rJiQiMAgBYCAJbACdMoRwACHsJSRpZc5S0ouN4AD+5fEHxvmPEC1KVYayYh3su6qgufh+k1ggXT0MGhszesp0i3vhPTqcKhQMxBi8ON80vwBk/Loc4EPKwAAA",
+    "fallbackSrc": "/images/spaghetti-forma-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/spaghetti-forma-mobile.avif",
+        "webp": "/images/spaghetti-forma-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/spaghetti-forma-tablet.avif",
+        "webp": "/images/spaghetti-forma-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/spaghetti-forma-desktop.avif",
+        "webp": "/images/spaghetti-forma-desktop.webp",
+        "width": 1920
+      }
+    }
+  },
+  "/images/tagliata-manzo": {
+    "baseName": "tagliata-manzo",
+    "width": 1920,
+    "height": 1081,
+    "aspectRatio": "1920 / 1081",
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAQCdASoMAAcAA8BgJbACdAB06RYAAMsDDjL3YuDeZzLtYjBYy+H1NlYbLCioi6BAJaPvED1Sb0zLy1LHkeJ4mvtACEeRW08O4AAA",
+    "fallbackSrc": "/images/tagliata-manzo-fallback.jpg",
+    "variants": {
+      "mobile": {
+        "avif": "/images/tagliata-manzo-mobile.avif",
+        "webp": "/images/tagliata-manzo-mobile.webp",
+        "width": 640
+      },
+      "tablet": {
+        "avif": "/images/tagliata-manzo-tablet.avif",
+        "webp": "/images/tagliata-manzo-tablet.webp",
+        "width": 1280
+      },
+      "desktop": {
+        "avif": "/images/tagliata-manzo-desktop.avif",
+        "webp": "/images/tagliata-manzo-desktop.webp",
+        "width": 1920
+      }
+    }
+  }
+}
